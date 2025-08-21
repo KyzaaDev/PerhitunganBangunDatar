@@ -1,0 +1,15 @@
+D:\ZakyC#\MultipleForm\MultipleForm\bin\Debug\MultipleForm.exe.config
+D:\ZakyC#\MultipleForm\MultipleForm\bin\Debug\MultipleForm.exe
+D:\ZakyC#\MultipleForm\MultipleForm\bin\Debug\MultipleForm.pdb
+D:\ZakyC#\MultipleForm\MultipleForm\obj\Debug\MultipleForm.csproj.AssemblyReference.cache
+D:\ZakyC#\MultipleForm\MultipleForm\obj\Debug\MultipleForm.csproj.SuggestedBindingRedirects.cache
+D:\ZakyC#\MultipleForm\MultipleForm\obj\Debug\MultipleForm.FormUtama.resources
+D:\ZakyC#\MultipleForm\MultipleForm\obj\Debug\MultipleForm.Properties.Resources.resources
+D:\ZakyC#\MultipleForm\MultipleForm\obj\Debug\MultipleForm.csproj.GenerateResource.cache
+D:\ZakyC#\MultipleForm\MultipleForm\obj\Debug\MultipleForm.csproj.CoreCompileInputs.cache
+D:\ZakyC#\MultipleForm\MultipleForm\obj\Debug\MultipleForm.exe
+D:\ZakyC#\MultipleForm\MultipleForm\obj\Debug\MultipleForm.pdb
+D:\ZakyC#\MultipleForm\MultipleForm\obj\Debug\MultipleForm.FormSegitiga.resources
+D:\ZakyC#\MultipleForm\MultipleForm\obj\Debug\MultipleForm.FormPersegi.resources
+D:\ZakyC#\MultipleForm\MultipleForm\obj\Debug\MultipleForm.FormLingkaran.resources
+D:\ZakyC#\MultipleForm\MultipleForm\obj\Debug\MultipleForm.FormPPanjang.resources
